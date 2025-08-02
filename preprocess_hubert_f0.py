@@ -38,6 +38,7 @@ def process_one(filename, hmodel, f0p, device, diff=False, mel_extractor=None):
         wav16k = torch.from_numpy(wav16k).to(device)
         c = hmodel.encoder(wav16k)
         torch.save(c.cpu(), soft_path)
+        logger.info(f"Save to file: {soft_path}")
 
     f0_path = filename + ".f0.npy"
     if not os.path.exists(f0_path):

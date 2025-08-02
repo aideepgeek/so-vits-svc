@@ -12,6 +12,7 @@
 
 </div>
 
+#### ✨ Windows bat批处理环境配置webui-user.bat，来自项目: [SUC-DriverOld/so-vits-svc-webUI-QuickStart-batk](https://github.com/SUC-DriverOld/so-vits-svc-webUI-QuickStart-bat)
 
 #### ✨ 带有 F0 曲线编辑器，角色混合时间轴编辑器的推理端 (Onnx 模型的用途）: [MoeVoiceStudio](https://github.com/NaruseMioShirakana/MoeVoiceStudio)
 

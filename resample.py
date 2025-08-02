@@ -74,7 +74,9 @@ def process_all_speakers():
 
 
 def process_all_speakers():
-    process_count = 30 if os.cpu_count() > 60 else (os.cpu_count() - 2 if os.cpu_count() > 4 else 1)
+    process_count = 30 if os.cpu_count() > 60 else (os.cpu_count()/2 - 2 if os.cpu_count() > 4 else 1)
+    process_count = 8
+    print(process_count)
     with ProcessPoolExecutor(max_workers=process_count) as executor:
         for speaker in speakers:
             spk_dir = os.path.join(args.in_dir, speaker)
@@ -88,8 +90,8 @@ def process_all_speakers():
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--sr2", type=int, default=44100, help="sampling rate")
-    parser.add_argument("--in_dir", type=str, default="./dataset_raw", help="path to source dir")
-    parser.add_argument("--out_dir2", type=str, default="./dataset/44k", help="path to target dir")
+    parser.add_argument("--in_dir", type=str, default="dataset_raw", help="path to source dir")
+    parser.add_argument("--out_dir2", type=str, default="dataset/44k", help="path to target dir")
     parser.add_argument("--skip_loudnorm", action="store_true", help="Skip loudness matching if you have done it")
     args = parser.parse_args()
 

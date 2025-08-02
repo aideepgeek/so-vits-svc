@@ -165,3 +165,9 @@ pretrain/
 .vscode/launch.json
 
 trained/**/
+*.wav
+*.mp3
+*.dll 
+*.qm
+*.exe 
+*.zip
